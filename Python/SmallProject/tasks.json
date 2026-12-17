@@ -1,0 +1,17 @@
+[
+    {
+        "title": "python",
+        "priority": "Medium",
+        "done": false
+    },
+    {
+        "title": "html",
+        "priority": "Low",
+        "done": false
+    },
+    {
+        "title": "Assignment 1",
+        "priority": "High",
+        "done": true
+    }
+]
